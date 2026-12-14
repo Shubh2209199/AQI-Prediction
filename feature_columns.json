@@ -1,0 +1,19 @@
+{
+  "feature_cols": [
+    "PM2.5",
+    "PM10",
+    "City_encoded",
+    "Year",
+    "Month",
+    "Day",
+    "DayOfWeek",
+    "Quarter",
+    "IsWeekend",
+    "DayOfYear",
+    "Month_sin",
+    "Month_cos",
+    "PM_ratio",
+    "PM_sum"
+  ],
+  "best_model": "Random Forest"
+}
